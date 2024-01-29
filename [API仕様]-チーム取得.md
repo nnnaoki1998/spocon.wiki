@@ -12,7 +12,7 @@ team.id = `パスの{id}`のteamレコードの情報をレスポンス
 | ------------- | ------ | ---- | ------------------------------- | 
 | id            | int    | ◯   | team.id                         | 
 | uuid          | string | ◯   | team.uuid                       | 
-|      name     | string | ◯   | team.name                       | 
+| name          | string | ◯   | team.name                       | 
 | icon_path     | string | ◯   | team.icon_path                  | 
 | description   | string | ◯   | team.description                | 
 | address_state | string | ◯   | team.address_state              | 
