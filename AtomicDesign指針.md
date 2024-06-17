@@ -16,7 +16,7 @@
 ### Organism
 
 - MoleculesやAtomsを組み合わせて１つの明らかな機能を持つコンポーネント
-- コンポーネントに必要なデータを取得して、MoleculesやAtomsに渡す
+- 必要なデータを取得して、MoleculesやAtomsに渡す
 - ex. チーム情報入力欄（チーム編集画面、チーム登録画面）、ヘッダー、サイドバー
 
 ### Templates
