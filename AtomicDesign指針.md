@@ -13,7 +13,7 @@
         - 複数の部品を扱うのであればMoleculesにする
         - そのためセレクトフィールドもMolecules
 
-### Organism
+### Organisms
 
 - MoleculesやAtomsを組み合わせて１つの明らかな機能を持つコンポーネント
 - 必要なデータを取得して、MoleculesやAtomsに渡す
