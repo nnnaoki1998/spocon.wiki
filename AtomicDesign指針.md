@@ -53,12 +53,14 @@ export const SpoconSelectField = <T,>({
 ### Molecules
 
 - Atoms を複数個使った再利用性のあるコンポーネント
+- 特定のプロダクトについての知識を持たない
 - ex. 入力フォーム（ラベル+テキストフィールド）、セレクトフォーム（ラベル+セレクトフィールド）、チャットのメッセージフィールド
 
 ### Organisms
 
-- MoleculesやAtomsを組み合わせて１つの明らかな機能を持つコンポーネント
-- 必要なデータを取得して、MoleculesやAtomsに渡す
+- Atoms、Molecules、他のOrganismsを組み合わせて１つの明らかな機能を持つコンポーネント
+- 特定のプロダクトについての知識を持つ
+- 必要なデータを取得して、Atoms、Molecules、他のOrganismsに渡す
 - ex. チーム情報入力欄（チーム編集画面、チーム登録画面）、ヘッダー、サイドバー
 
 ### Templates
