@@ -3,15 +3,57 @@
 ### Atoms
 
 - これ以上分けられない単位
-- ex. ボタン、テキストフィールドなど
+- 特定のプロダクトについての知識を持たない
+- ex. ボタン、テキストフィールド、セレクトフィールドなど
+
+[Q]セレクトフィールドは複数のMUIの構成要素をで表現されるが、atomsで管理する？
+
+実際のセレクトフィールドのコンポーネント
+```
+export const SpoconSelectField = <T,>({
+  selectFieldId,
+  labelId,
+  label,
+  selectionItems,
+  getSelectionItemKey,
+  getSlectionItemName,
+  value,
+  onChange,
+}: Props<T>) => (
+  <FormControl fullWidth>
+    <InputLabel id={labelId}>{label}</InputLabel>
+    <Select
+      labelId={labelId}
+      id={selectFieldId}
+      value={value}
+      label={label}
+      onChange={onChange}
+      sx={{ width: '100%' }}
+    >
+      {selectionItems?.map((item) => (
+        <MenuItem
+          key={getSelectionItemKey(item)}
+          value={getSlectionItemName(item)}
+        >
+          {getSlectionItemName(item)}
+        </MenuItem>
+      ))}
+    </Select>
+  </FormControl>
+);
+
+```
+[A] atoms配下で管理する
+- 実装に引きずられて管理する場所を決めるのではなく、その部品自体に着目（UI視点）して管理場所を決める
+  - もしMUIの構成要素を複数持つことからMoleculesで管理するようにした場合、開発者は実装を知っていないとセレクトフィールドのパーツを見つけるのが難しくなる
+  - またMUIではなく他のデザインフレームワークを使用して1つの構成要素でセレクトフィールドを表現できた場合、ディレクトリを移動させるのか？->その場合importの変更など影響範囲が大きくなる
+  - そのため実装ベースではなく、部品がどのAtomicDesignのコンポーネントの制約を満たしているかをもとに検討する
+
 
 ### Molecules
 
 - Atoms を複数個使った再利用性のあるコンポーネント
-- ex. 入力フォーム（ラベル+テキストフィールド）、チャットのメッセージフィールド、セレクトフィールド
-    - セレクトフィールドは複数のmuiのパーツを使って表現するが、これもMoleculesにする？
-        - 複数の部品を扱うのであればMoleculesにする
-        - そのためセレクトフィールドもMolecules
+- ex. 入力フォーム（ラベル+テキストフィールド）、セレクトフォーム（ラベル+セレクトフィールド）、チャットのメッセージフィールド
 
 ### Organisms
 
@@ -40,6 +82,8 @@ Atoms, Molecules, Templates は**ユーザーインターフェース**や、親
 Organisms と Pages はコンテンツに関心が高い。API や store など**データの取得・変更の責務を持つ。**
 > 
 
-参考記事
+## 参考記事
 
-https://qiita.com/d2cid-kimura/items/4aee84da42131f40b808
+- https://qiita.com/d2cid-kimura/items/4aee84da42131f40b808
+- https://zenn.dev/sterashima78/articles/0cf4bb52112c7b
+- https://zenn.dev/misuken/articles/cc569a131949be
