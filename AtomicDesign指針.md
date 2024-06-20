@@ -67,11 +67,13 @@ export const SpoconSelectField = <T,>({
 
 - Organismsによるコンポーネント郡の枠組みを構成するコンポーネント
 - レイアウトやコンポーネントの配置に焦点を当てる
+- レイアウトが一緒の場合は1つのTemplateを複数Pagesで共有してもOK（チーム登録画面と編集画面のような） => ２つの画面で同じレイアウトを共有して、常にデザインを保つ
 - ex. Header, Footer, Sidebar, MainContentAreaなどのOrganismsを含むページの骨組み
 
 ### Pages
 
 - ページのエンドポイントになるコンポーネント
+- 基本的に1画面に1つのPageが紐づく
 - ページで必要なデータを取得して下位コンポーネントに渡す
 - ex. Templatesを囲むタグとTemplatesに必要なデータを渡す骨組み
 
