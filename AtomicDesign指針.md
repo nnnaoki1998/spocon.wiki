@@ -65,7 +65,7 @@ export const SpoconSelectField = <T,>({
 
 ### Templates
 
-- OrganismsやMoleculesを組み合わせてページの枠組みを構成するコンポーネント
+- Organismsによるコンポーネント郡の枠組みを構成するコンポーネント
 - レイアウトやコンポーネントの配置に焦点を当てる
 - ex. Header, Footer, Sidebar, MainContentAreaなどのOrganismsを含むページの骨組み
 
