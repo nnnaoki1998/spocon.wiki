@@ -79,7 +79,7 @@ export const SpoconSelectField = <T,>({
 
 ## ロジックを呼び出すコンポーネント
 
-各コンポーネントの責務を分離してコンポーネントの再利用性を高めるため、Atoms、Molecules、Templatesにはロジックは書かず、Pages、Organismsにロジックを持つように設計する。
+各コンポーネントの責務を分離してコンポーネントの再利用性を高めるため、Atoms、Molecules、Templatesにはロジックは書かず、Pages、Organismsにロジックを持つように実装する。
 
 > Atoms, Molecules, Templates は**レイアウトとしてのまとまり**、Organisms と Pages は**コンテンツベースでのまとまりとする。**
 Atoms, Molecules, Templates は**ユーザーインターフェース**や、親コンポーネントから渡された**データをどう表示するかに専念**する。
