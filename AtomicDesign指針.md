@@ -108,7 +108,7 @@ Organisms と Pages はコンテンツに関心が高い。API や store など*
 - 役割としては枠組みのデザインとなるワイヤーフレームのようなもののため、末尾をFrameとする
 
 ### Pages
-- ページの名称（TeamProfileEditのようなイメージ）
+- ページの名称（ex. TeamProfileEdit）
 - 基本的に1ページに1Pagesができるため
 
 ## 参考記事
