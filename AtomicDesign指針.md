@@ -67,6 +67,7 @@ export const SpoconSelectField = <T,>({
 
 - 複数のOrganismsからページ全体（ヘッダー、フッター含む）の枠組みを構成するコンポーネント
 - レイアウトやコンポーネントの配置に焦点を当てる
+- ページに必要なOrganismsを呼び出して、デザインを整える役割
 - レイアウトが一緒の場合は1つのTemplateを複数Pagesで共有してもOK（チーム登録画面と編集画面のような） => ２つの画面で同じレイアウトを共有して、常に同じデザインを保つ
 - ex. Header, Footer, Sidebar, MainContentAreaなどのOrganismsを含むページの骨組み
 
