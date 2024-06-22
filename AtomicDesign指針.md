@@ -120,3 +120,4 @@ Organisms と Pages はコンテンツに関心が高い。API や store など*
 - https://qiita.com/d2cid-kimura/items/4aee84da42131f40b808
 - https://zenn.dev/sterashima78/articles/0cf4bb52112c7b
 - https://zenn.dev/misuken/articles/cc569a131949be
+- https://hongo.dev/blog/introduce-atomic-design-as-refactoring/
